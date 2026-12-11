@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to recover a deleted work item in Jira Cloud (and what actually works)</title>
-<meta name="description" content="Jira Cloud has no recycle bin for a single deleted issue. What you can still recover, where to look, why a backup will not help, and how to stop it happening again.">
+<meta name="description" content="Some Jira Cloud sites now have a trash for deleted work items. On the rest, a deleted issue is gone for good. What you can still recover, where to look, why a backup will not help, and how to stop it happening again.">
 <meta property="og:title" content="How to recover a deleted work item in Jira Cloud (and what actually works)">
-<meta property="og:description" content="Jira Cloud has no recycle bin for a single deleted issue. What you can still recover, where to look, why a backup will not help, and how to stop it happening again.">
+<meta property="og:description" content="Some Jira Cloud sites now have a trash for deleted work items. On the rest, a deleted issue is gone for good. What you can still recover, where to look, why a backup will not help, and how to stop it happening again.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://clearwren.com/guide-jira-deleted-work-item.html">
 <link rel="canonical" href="https://clearwren.com/guide-jira-deleted-work-item.html">
@@ -70,9 +70,10 @@
 
   <h2>Why Jira cannot bring it back</h2>
   <p>
-    Deleting a single work item in Jira Cloud is permanent. There is no trash or recycle bin for it, and no undo.
-    Whole spaces (projects) go to a trash for 60 days, but single items do not. Atlassian's own feature request for
-    a recycle bin, <a href="https://jira.atlassian.com/browse/JRACLOUD-36415">JRACLOUD-36415</a>, has been open since 2014.
+    Some Jira Cloud sites now move a deleted work item to a trash, where it can be restored. If your site has it,
+    look there first. On sites without it, deleting a single work item is permanent, with no undo. Whole spaces
+    (projects) go to a trash for 60 days. Atlassian's feature request for a recycle bin for work items,
+    <a href="https://jira.atlassian.com/browse/JRACLOUD-36415">JRACLOUD-36415</a>, has been open since 2014.
   </p>
   <p>
     A backup does not solve it either. Restoring a Jira Cloud backup replaces the whole site, so everything that
