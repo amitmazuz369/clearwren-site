@@ -20,6 +20,7 @@
 - [How to recover a deleted work item in Jira Cloud](https://clearwren.com/guide-jira-deleted-work-item.html): what can still be recovered, why a backup will not help, how to prevent it
 - [Confluence and WCAG](https://clearwren.com/guide-confluence-wcag.html): what Atlassian's VPAT covers and what is the customer's responsibility
 - [Alt text in Confluence](https://clearwren.com/guide-alt-text.html): how to add it and write it well
+- [Alt text after a move to Confluence Cloud](https://clearwren.com/guide-cloud-migration-alt-text.html): how to check whether images lost it, and what to do before the old site goes
 - [ADA Title II and Confluence](https://clearwren.com/guide-ada-title-ii.html): the April 2027 and 2028 deadlines and scope
 - [Universities and the April 2027 deadline](https://clearwren.com/guide-higher-education.html)
 - [The European Accessibility Act for documentation teams](https://clearwren.com/guide-eaa.html)

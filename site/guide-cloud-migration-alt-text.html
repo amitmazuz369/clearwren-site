@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moved Confluence to Cloud? Check the alt text on your images</title>
+<meta name="description" content="Images that sit next to text can lose their alt text in a move from Confluence Data Center to Cloud. How to check your site, and what to do before the old one goes.">
+<meta property="og:title" content="Moved Confluence to Cloud? Check the alt text on your images">
+<meta property="og:description" content="Images that sit next to text can lose their alt text in a move from Confluence Data Center to Cloud. How to check your site, and what to do before the old one goes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://clearwren.com/guide-cloud-migration-alt-text.html">
+<link rel="canonical" href="https://clearwren.com/guide-cloud-migration-alt-text.html">
+<meta property="og:image" content="https://clearwren.com/assets/og/clarable.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Clearwren","url":"https://clearwren.com/","email":"support@clearwren.com","logo":"https://clearwren.com/assets/clearwren-wren-144.png"}]}</script>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/clearwren-wren.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/clearwren-wren-144.png">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 512 512" aria-hidden="true" focusable="false">
+  <rect width="512" height="512" rx="112" fill="#1c5d99"/>
+  <g transform="translate(-13 -25)">
+    <path d="M222 340 V420.8 M258 340 V400" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+    <path d="M150 374 L206 430 L386 326" fill="none" stroke="#f2b544" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M178 234 L128 138" stroke="#ffffff" stroke-width="44" stroke-linecap="round"/>
+    <ellipse cx="238" cy="272" rx="100" ry="80" fill="#ffffff"/>
+    <circle cx="330" cy="204" r="54" fill="#ffffff"/>
+    <path d="M378 189 L430 204 L378 219 Z" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="342" cy="194" r="10" fill="#1c5d99"/>
+  </g>
+</svg> Clearwren</a>
+    <nav class="site">
+        <a href="/">Clarable</a>
+        <a href="/restorable.html">Restorable</a>
+        <a href="/checker.html">Free checker</a>
+        <a href="/guides.html">Guides</a>
+        <a href="/pricing.html">Pricing</a>
+        <a href="/about.html">About</a>
+        <a href="/support.html">Support</a>
+    </nav>
+  </div>
+</header>
+<main id="content" tabindex="-1">
+  <div class="wrap">
+<h1>Moved Confluence to Cloud? Check the alt text on your images</h1>
+<p class="lede">
+  If your team has moved from Confluence Data Center to Cloud, look at the images that sit
+  next to text. At least one US university found that theirs lost their alt text on the way.
+</p>
+
+<div class="prose">
+  <h2>What they reported</h2>
+  <p>
+    The university's public help page says that images placed beside text or line breaks were
+    converted to an inline format during the migration. Those images can't be resized, don't
+    open in preview, and have no alt text. The fix is manual: copy the image, paste it back,
+    and write the alt text again.
+  </p>
+  <p>
+    This is one organisation's account. We have not reproduced it on a migration of our own,
+    and your site may behave differently. It only takes a few minutes to find out.
+  </p>
+
+  <h2>How to check your site</h2>
+  <ol>
+    <li>Pick a page that had screenshots inside sentences, steps or table cells before the move.</li>
+    <li>Open it in Cloud and click one of those images. If it doesn't open in preview, it may be one of the inline ones.</li>
+    <li>Edit the page, select the image and look for its alt text.</li>
+    <li>If the old site is still running, compare the two pages.</li>
+  </ol>
+
+  <h2>Do this before you switch the old site off</h2>
+  <p>
+    The old pages still hold the alt text people wrote. Once that site is gone, someone has to
+    write it all again.
+  </p>
+
+  <h2>Checking a whole space</h2>
+  <p>
+    The Confluence Cloud REST API can return a page in Atlassian Document Format. Inline images
+    appear there as <code>mediaInline</code> nodes, and the ones to fix have no <code>alt</code>
+    value. A short script can list them for a space.
+  </p>
+  <p>
+    Don't fill the gaps with file names. <code>Screenshot 2026-01-04.png</code> counts as alt
+    text to a simple check, and it tells the reader nothing. Our guide to
+    <a href="/guide-alt-text.html">writing alt text in Confluence</a> covers what to put there instead.
+  </p>
+
+  <h2>Why it matters this spring</h2>
+  <p>
+    US public bodies that serve 50,000 people or more have until 26 April 2027 to meet WCAG 2.1 AA
+    under the <a href="/guide-ada-title-ii.html">ADA Title II rule</a>. Alt text is the first
+    criterion in WCAG. A court case about that date is open, so check the current rule before you
+    plan around it.
+  </p>
+  <p>
+    We make Clarable, a Confluence Cloud app that scans a space and lists images with no alt text
+    or with a file name in its place, inline images included. Everything above works without it.
+  </p>
+</div>
+
+<aside class="signup">
+  <h2>Try it on your own space</h2>
+  <p>Clarable is on the Atlassian Marketplace. Free for sites of 10 users or fewer.</p>
+  <p><a class="btn btn-primary" href="https://marketplace.atlassian.com/apps/2203523728?utm_source=clearwren.com&amp;utm_medium=referral&amp;utm_campaign=site&amp;utm_content=guide-cloud-migration-alt-text">Get it on the Atlassian Marketplace</a></p>
+</aside>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2027 Clearwren</span>
+    <a href="/">Clarable</a>
+    <a href="/checks.html">What Clarable checks</a>
+    <a href="/wcag.html">WCAG reference</a>
+    <a href="/docs.html">Clarable docs</a>
+    <a href="/restorable.html">Restorable</a>
+    <a href="/restorable.html#docs">Restorable docs</a>
+    <a href="/guide-jira-deleted-work-item.html">Recover a deleted work item</a>
+    <a href="/about.html">About</a>
+    <a href="/security.html">Security</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <span class="spacer"></span>
+    <a href="mailto:support@clearwren.com">support@clearwren.com</a>
+  </div>
+</footer>
+</body>
+</html>
